@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Progress tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="about"> 
+    <h1>My Progress Tracker</h1>
+    <p>This is a simple website where I am going to update my everyday productivity, what I have learnt, what i revised, what i did, everthing everday.</p>
+    </div>
+
+    <div class="goals">
+        <h2>This week's Goals</h2>
+        <ul>
+            <li>Complete Javascript and DOM</li>
+            <li>Complete Queues and Stacks</li>
+            <li>Week 4 complete on DSA g4g</li>
+        </ul>
+    </div>
+
+    <div class="sections">
+
+        <div class="grid-container" id="parent"></div>
+        <div class="entrybox">
+            <h2>What you did today?</h2>
+            <textarea id="message" rows="20" cols="40" placeholder="your entry goes here"></textarea>
+            <br>
+            <button onclick="entryValue()">Submit</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

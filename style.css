@@ -1,0 +1,114 @@
+body {
+    background-image: url("src/1351253.png");
+    background-repeat: no-repeat;
+    background-position: left top;
+    background-attachment: fixed;
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.about {
+    text-align: center;
+    width: 100%;
+}
+.grid-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+.goals {
+    align-items: center;
+    background-color: hsla(5, 49%, 40%, 0.8);
+    border: 5px solid;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: auto;
+    margin-bottom: 5vh;
+}
+.goals h2{
+    margin-left: 5%;
+}
+.goals:hover {
+    background-color: hsla(5, 49%, 50%, 0.8);
+    
+}
+
+.day {
+    /* margin: auto; */
+    margin-bottom: 3vh;
+    width: 100%;
+    height: 100%;
+    border: 5px solid;
+    border-radius: 20px;
+    align-items: center;
+    background-color: hsla(112, 88%, 20%, 0.8); 
+
+}
+.day h2{
+    margin-left: 5%;
+}
+.day:hover {
+    /* background-color: green;
+     */
+    background-color: hsla(112, 88%, 30%, 0.8); 
+
+}
+
+.sections {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+}
+.entrybox {
+    height: 40%;
+    border: 5px solid;
+    border-radius: 20px;
+    /* margin-top:20px; */
+    background-color: hsla(230, 89%, 40%, 0.8);
+    text-align: center;
+    width: 100%;
+    overflow: hidden;
+}
+.entrybox:hover {
+    background-color: hsla(230, 89%, 50%, 0.8);
+
+}
+button {
+    width:100%;
+    border: none;
+    padding: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color:hsl(348, 83%, 47%);
+    color: white;
+}
+button:hover{
+    background-color:hsl(62, 71%, 47%);
+    color: black;
+
+}
+textarea {
+    width: 90%;
+}
+
+
+@media (min-width: 768px) {
+    .sections {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .entrybox {
+        width: 30%;
+        margin-left: 20px;
+    }
+}
